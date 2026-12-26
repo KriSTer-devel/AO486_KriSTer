@@ -1,0 +1,15 @@
+# KV260 Drop-In MiSTer Core Manifest: Ao486
+id=ao486
+name=Ao486 (MiSTer KV260)
+category=Computer
+description=Upstream MiSTer-devel Ao486 core ported to AMD Kria KV260 (URAM288 0-BRAM kit)
+bitstream=/lib/firmware/mister-ao486/mister_ao486_kv260.bit.bin
+dtbo=/lib/firmware/mister-ao486/mister_ao486_kv260.dtbo
+overlay=mister-ao486
+launcher=/usr/local/bin/kv260-hps-daemon
+args=--base 0x80000000 --core ao486
+hps_daemon=1
+hps_base=0x80000000
+config_section=ao486
+nvram_dir=/media/fat/config/nvram/ao486
+enabled=1

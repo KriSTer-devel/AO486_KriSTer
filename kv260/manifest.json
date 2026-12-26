@@ -1,0 +1,23 @@
+{
+  "core_id": "ao486",
+  "krister_repo": "https://github.com/KriSTer-devel/AO486_KriSTer",
+  "name": "ao486 (486 PC)",
+  "category": "Computer",
+  "upstream_repo": "https://github.com/MiSTer-devel/ao486_MiSTer.git",
+  "upstream_commit": "7619c26e306fc575dddeaf9fa69ffb8fe151f230",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_ao486_kv260.tcl",
+  "rtl_file_count": 68,
+  "pll": {
+    "vco_mhz": 900.0,
+    "err_pct": 0.0,
+    "mult_f": 18.0,
+    "divclk_divide": 1,
+    "clk0_divide_f": 10.0,
+    "clk1_divide": 15,
+    "clk2_divide": 75
+  },
+  "verification_status": "VERIFIED LIVE HDMI PASS",
+  "hdmi_status": "360x256 (VGA) @ 60.00 Hz, AXI_ERR=0 (779 IDE0 sectors read, 31 written via EXT_BUS)"
+}
